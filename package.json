@@ -1,0 +1,31 @@
+{
+  "name": "gemma-tool-fixer",
+  "version": "0.1.0",
+  "description": "OpenAI-compatible proxy that reconstructs Gemma 4's native tool-call output into proper tool_calls JSON for LM Studio's MLX runtime.",
+  "type": "module",
+  "main": "server.ts",
+  "scripts": {
+    "start": "bun server.ts",
+    "dev": "bun --watch server.ts"
+  },
+  "license": "MIT",
+  "engines": {
+    "bun": ">=1.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fishloa/gemma-tool-fixer"
+  },
+  "keywords": [
+    "lm-studio",
+    "lmstudio",
+    "gemma",
+    "gemma-4",
+    "mlx",
+    "tool-calling",
+    "function-calling",
+    "openai",
+    "proxy",
+    "opencode"
+  ]
+}
